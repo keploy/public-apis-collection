@@ -480,6 +480,7 @@ Most requested APIs for common application features:
 | [Deck of Cards API](https://deckofcardsapi.com/) | <details><summary>Simulate a deck of cards including shuffling and drawing</summary>Useful for creating card games, testing logic, or teaching card mechanics.</details> | None | Easy |
 | [RAWG Video Games Database API](https://rawg.io/apidocs) | <details><summary>Largest open video game database API</summary>Includes game titles, genres, ratings, developers, and stores.</details> | API Key | Easy |
 | [Comic Vine API](https://comicvine.gamespot.com/api/) | <details><summary>Comics, characters, volumes, issues & publishers</summary>Great for superhero or comic tracking apps.</details> | API Key | Medium |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | <details><summary>Pokémon lookup and type effectiveness</summary>Search for a species by name or calculate weaknesses, resistances, and immunities for a pair of defending types.</details> | None | Easy |
 
 
 ---
