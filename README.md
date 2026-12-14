@@ -281,6 +281,7 @@ Most requested APIs for common application features:
 | [Coinbase API](https://docs.cdp.coinbase.com/coinbase-app/docs/auth/api-key-authentication) | <details><summary>Retail & institutional crypto trading</summary>Offers account management, market data, and trading endpoints; requires API key, secret, and passphrase—supports both wallet and exchange operations.</details> | API Key + Secret + Passphrase | Medium |
 | [CoinDCX API](https://docs.coindcx.com/) | <details><summary>India-based INR crypto trading</summary>Liquid, low-latency REST APIs for spot and futures, market data, and trading on 700+ markets (INR/crypto and crypto/crypto).</details> | API Key | Medium |
 | [Gemini API](https://docs.gemini.com/rest-api/) | <details><summary>US-based crypto exchange platform</summary>Provides secure account, order, and market data endpoints; supports both REST and FIX; strict rate limits and robust request signing are required.</details> | API Key + Secret | Medium |
+| [TronixRent](https://tronix.rent/tron-energy-api) | <details><summary>Read-only price quotes for TRON Energy and Bandwidth packages</summary>Use <code>GET https://tronix.rent/v1/dashboard</code> to compare package sizes and total prices in TRX. Reading quotes is free and creates no order. Resource rental is a separate paid service. <a href="https://gist.github.com/info14fourteen-creator/27d132c7b6f4c32c5d26149ca6354be0">Request example and OpenAPI schema</a></details> | None | Easy |
 
 ---
 
