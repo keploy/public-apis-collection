@@ -397,6 +397,7 @@ Most requested APIs for common application features:
 | [Google Meet (via Calendar API)](https://console.cloud.google.com/) | <details><summary>Create Meet links by scheduling calendar events</summary>Use the Google Calendar API to schedule events with embedded Google Meet links. Requires OAuth token and calendar scope.</details> | OAuth | Medium |
 | [Mailjet API](https://dev.mailjet.com/email/guides/send-api-v31/) | <details><summary>Send transactional or marketing emails via REST API</summary>Track email status, deliverability, opens, and clicks.</details> | API Key | Medium |
 | [Brevo (Sendinblue) API](https://developers.brevo.com/docs) | <details><summary>Email and SMS communication platform API</summary>Use for newsletters, OTPs, and alerts with real-time analytics.</details> | API Key | Easy |
+| [FairValid Customer API](https://fairvalid.com/help/api) | <details><summary>User-directed email verification with asynchronous job results and workspace-credit reads</summary>Submit addresses in bulk jobs, then read job state and paginated results, and check available or held workspace credits using a scoped server API key. The permanent free tier gives 300 shared credits each month with no rollover (FairMatch uses the same allowance), plus optional paid credits; a valid or invalid verification costs 1 credit, while unknown or catch-all costs zero net credits. The [OpenAPI 3.1 spec](https://fairvalid.com/help/api/openapi.json) and [hosted MCP setup](https://fairvalid.com/help/mcp) are also available.</details> | API Key | Medium |
 
 
 
