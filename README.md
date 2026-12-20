@@ -500,6 +500,7 @@ Most requested APIs for common application features:
 | [OpenSky Network API](https://opensky-network.org/apidoc/rest.html) | <details><summary>Real-time and historical flight data for academic and non-commercial use.</summary>Track flights, get aircraft positions, and access a wealth of aviation data. A great free alternative for hobbyist projects.</details> | None | Medium |
 | [OpenCage Geocoder](https://opencagedata.com/api) | <details><summary>Geocoding and reverse geocoding API</summary>Built on OSM and other open sources — excellent for global location search and address formatting.</details> | API Key | Medium |
 | [Geoapify](https://apidocs.geoapify.com/) | <details><summary>All-in-one mapping, routing, and location services</summary>Great for map visualizations, POI search, and route planning apps.</details> | API Key | Medium |
+| [PostalCodes.info](https://postalcodes.info/docs) | <details><summary>Global postal code lookup and reverse geocoding</summary>Look up postal codes across 249 ISO-3166 countries and territories, reverse geocode coordinates, validate addresses with UPU S42 formats, and run Haversine radius searches. Documented JSON REST API with an OpenAPI 3.1.0 specification and a free tier of 100 requests/day.</details> | None/API Key | Easy |
 
 
 
