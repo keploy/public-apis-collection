@@ -619,6 +619,7 @@ Most requested APIs for common application features:
 
 | API | Description | Auth | Difficulty |
 |-----|-------------|------|------------|
+| [B2B Influencers](https://b2binfluencer.marketing/for-agents/) | <details><summary>Find B2B podcasts by topic or sponsor.</summary>Set `kind=podcast` on `GET /api/publications` to retrieve show names, websites and topic tags. Use `has_sponsors=true` to find shows with recorded sponsorships.</details> | None | Easy |
 | [Listen Notes](https://www.listennotes.com/api/docs/) | <details><summary>The most comprehensive podcast database. Search for podcasts, episodes, and even listen to audio clips.</summary>This API is often called the "Google of podcasts." It allows you to build podcast players, discovery platforms, or analytical tools.</details> | API Key | Easy |
 | [Podcast Index](https://podcastindex-org.github.io/docs-api/) | <details><summary>An open, developer-friendly podcast database. Focused on preserving podcasting as a platform for free speech.</summary>Provides a free and open alternative for accessing podcast metadata, including feeds, episodes, and categories.</details> | API Key | Easy |
 | [Podbean](https://developers.podbean.com/) | <details><summary>Podcast hosting and management platform with a free plan and a 14-day free trial for premium features.</summary>Allows programmatic management of podcasts, episodes, stats, and publishing workflows.</details> | API Key | Easy |
